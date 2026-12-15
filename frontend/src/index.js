@@ -32,6 +32,9 @@ import UserListScreen from './screens/admin/UserListScreen';
 import UserEditScreen from './screens/admin/UserEditScreen';
 import store from './store';
 import { Provider } from 'react-redux';
+import { startTimeMachineScroll } from './timeMachineScroll';
+
+startTimeMachineScroll();
 
 const router = createBrowserRouter(
   createRoutesFromElements(
